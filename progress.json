@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:31:34.810Z",
+  "generated_at": "2026-12-21T04:32:02.524Z",
   "items": {
     "problem:1268": {
       "kind": "problem",
@@ -127,7 +127,7 @@
       "url": "https://www.deep-ml.com/problems/1281",
       "path": "problems/1281-tensor-puzzle-sequence-mask-by-lengths",
       "first_solved_at": "2026-12-21T04:31:34.204Z",
-      "last_pushed_at": "2026-12-21T04:31:34.204Z",
+      "last_pushed_at": "2026-12-21T04:32:01.789Z",
       "language": "python",
       "lines": 8
     }
